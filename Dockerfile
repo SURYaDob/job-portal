@@ -14,5 +14,4 @@ COPY --from=build /app/target/job-portal-1.0.0.jar app.jar
 RUN mkdir -p /app/uploads && chown -R app:app /app
 USER app
 EXPOSE 8080
-ENV SPRING_PROFILES_ACTIVE=mysql
 ENTRYPOINT ["java", "-jar", "app.jar"]
