@@ -6,6 +6,10 @@
 
 A full-stack job portal where candidates search jobs and apply with a resume, and recruiters post jobs and manage applicants through a status pipeline.
 
+### [Live Demo](https://job-portal-suraj.onrender.com)
+
+The demo runs on Render with the free plan and H2 database. The first request after 15 minutes of inactivity can take about 1-2 minutes to wake the service. Demo accounts: `candidate@demo.com` / `Password@123`, `recruiter@demo.com` / `Password@123`.
+
 [![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)](https://openjdk.org/)
 [![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.2.5-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)](https://spring.io/projects/spring-boot)
 [![Testing](https://img.shields.io/badge/Tests-7%20passing-brightgreen?style=for-the-badge&logo=junit5)](https://junit.org/junit5/)
@@ -206,7 +210,8 @@ The app starts on **http://localhost:8080** with the `mysql` profile. Uploaded r
 - Email notifications are written to the application log (`NotificationService`). The next step is to connect an SMTP provider or an async queue.
 - Resumes are stored on local disk. The next step is object storage such as AWS S3 or Cloudinary.
 - Access tokens only. Refresh tokens and logout revocation are planned.
-- No live deployment link yet. The next step is to deploy the Docker image to Render or Railway with a managed MySQL database.
+- The live demo runs on Render with the free plan and an in-memory H2 database. Data resets on each deploy or restart, and uploaded resumes are lost because the disk is temporary. The next step is a persistent database (MySQL) and object storage for resumes.
+- Render setup: the `render.yaml` Blueprint deploys the Dockerfile as a free web service with `APP_SEED=true` and a generated `JWT_SECRET`.
 
 ---
 
