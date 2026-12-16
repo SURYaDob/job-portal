@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="JobPortal — find developer jobs, apply with your resume, and manage applicants as a recruiter." />
+  <title>JobPortal — Find your next developer job</title>
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container nav">
+      <a class="brand" href="#/jobs">
+        <span class="brand-mark">JP</span>
+        <span>Job<span class="brand-accent">Portal</span></span>
+      </a>
+      <nav id="nav-links" class="nav-links" aria-label="Main navigation"></nav>
+      <div id="nav-auth" class="nav-auth"></div>
+    </div>
+  </header>
+
+  <main id="app" class="container page"></main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>JobPortal — Spring Boot, Spring Security, JWT &amp; JavaScript</span>
+      <a href="/swagger-ui.html" target="_blank" rel="noopener">API Docs</a>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
